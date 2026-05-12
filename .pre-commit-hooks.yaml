@@ -1,0 +1,8 @@
+- id: hadolint
+  name: Lint Dockerfiles
+  description: Dockerfile formatter (prebuilt upstream executable)
+  language: python
+  entry: hadolint
+  types: [dockerfile]
+  stages: [pre-commit, pre-merge-commit, pre-push, manual]
+  minimum_pre_commit_version: 3.2.0 # for "stages" names
